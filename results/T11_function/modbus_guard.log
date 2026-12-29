@@ -1,0 +1,30 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	modbus_guard
+#open	2026-12-28-11-18-22
+#fields	ts	uid	src	dst	fc	kind	detail
+#types	time	string	addr	addr	count	string	string
+1798115368.225927	Cbuokx49bsVDkooJQf	172.27.224.10	172.27.224.250	4	ModbusGuard::Unauthorized_Function	function not allowed for this client
+1798118561.459695	CEgtUq3vIKd3SEs5Vi	172.27.224.49	172.27.224.250	3	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1798119176.995241	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	43	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.006985	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.016232	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.026858	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.036565	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.046588	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.057169	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.067478	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.076930	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.086304	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.097234	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.106178	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.116880	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.126346	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.136736	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.147491	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.156803	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.166259	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.177871	CprsZS2bsMrfmoVQAa	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+#close	2026-12-28-11-18-24

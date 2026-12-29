@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	packet_filter
+#open	2026-12-28-11-18-25
+#fields	ts	node	filter	init	success	failure_reason
+#types	time	string	string	bool	bool	string
+1798456705.569829	zeek	ip or not ip	T	T	-
+#close	2026-12-28-11-18-29

@@ -1,0 +1,59 @@
+== T5 baseline start 2026-12-24 11:15:59
+== T5 baseline end 2026-12-24 13:22:28
+== T6 2026-12-24 13:22:41.440383081
+00000000: 0001 0000 0005 0103 0200 01              ...........
+== T6 end 13:22:45
+== T7 2026-12-24 13:28:25.475484128
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-24 13:28 +0000
+NSE: failed to initialize the script engine:
+/usr/share/nmap/nse_main.lua:829: 'modicon-info' did not match a category, filename, or directory
+stack traceback:
+	[C]: in function 'error'
+	/usr/share/nmap/nse_main.lua:829: in local 'get_chosen_scripts'
+	/usr/share/nmap/nse_main.lua:1364: in main chunk
+	[C]: in ?
+
+QUITTING!
+== T7 end 13:28:25
+== T7 2026-12-24 13:32:52.683273306 (modicon-info.nse sha256 4416a33fe0d12515...)
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-24 13:32 +0000
+NSE: DEPRECATION WARNING: bin.lua is deprecated. Please use Lua 5.3 string.pack
+Nmap scan report for 172.27.224.250
+Host is up (0.0019s latency).
+
+PORT    STATE SERVICE
+502/tcp open  Modbus
+| modicon-info: 
+|   Vendor Name: Schneider Electric  
+|   Network Module: BMX P34 20302
+|   CPU Module: BMX P34 20302
+|   Firmware: v2.4
+|   Memory Card: BMXRMS008MP
+|   Project Information: Project - V6.0   CDIS-PC C:\Users\CDIS\Desktop\cdis.STU
+|   Project Revision: 0.0.30
+|_  Project Last Modified: 4/5/2019 16:46:48
+
+Nmap done: 1 IP address (1 host up) scanned in 4.43 seconds
+== T7 end 13:32:57
+== T8 2026-12-24 13:38:20.969630205
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-24 13:38 +0000
+Nmap scan report for 172.27.224.200
+Host is up (0.00092s latency).
+
+PORT      STATE  SERVICE
+21/tcp    closed ftp
+22/tcp    closed ssh
+23/tcp    open   telnet
+80/tcp    closed http
+102/tcp   closed iso-tsap
+443/tcp   closed https
+502/tcp   closed mbap
+4840/tcp  closed opcua-tcp
+20000/tcp closed dnp
+44818/tcp closed EtherNetIP-2
+47808/tcp closed bacnet
+
+Nmap done: 1 IP address (1 host up) scanned in 8.49 seconds
+== T8 end 13:38:29
+== live session stop 2026-12-24 13:39:27
+71b7685a6d5add6ba20874ac53b970ef2b0c0541b0b5d4816eeb7b4c370d7636  live_20261224_1115.pcap

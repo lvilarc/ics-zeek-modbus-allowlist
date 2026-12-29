@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-12-28-11-17-50
+#fields	ts	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	failure_reason	failure_data
+#types	time	string	string	string	string	addr	port	addr	port	enum	string	string
+1794730743.628359	protocol	HTTP	CbumJt1jOcDFhHJVi8	-	172.27.224.98	57092	172.27.224.250	21	tcp	not a http reply line	-
+1794730743.678377	protocol	HTTP	CpJCqb2tSc3O1Z2P5j	-	172.27.224.98	57100	172.27.224.250	21	tcp	not a http reply line	-
+1794730743.778385	protocol	SSL	CKsJVV7gX1RjFIg95	-	172.27.224.98	57144	172.27.224.250	21	tcp	Invalid version late in TLS connection. Packet reported version: 12849	-
+1794730743.818445	protocol	SSL	C3j4nxuMkZTELmm7a	-	172.27.224.98	57174	172.27.224.250	21	tcp	Invalid version late in TLS connection. Packet reported version: 12849	-
+1794730743.898371	protocol	HTTP	CcKkno4CmFJzNdxQb7	-	172.27.224.98	57210	172.27.224.250	21	tcp	not a http reply line	-
+#close	2026-12-28-11-17-57

@@ -1,0 +1,19 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	modbus_guard
+#open	2026-12-28-11-18-02
+#fields	ts	uid	src	dst	fc	kind	detail
+#types	time	string	addr	addr	count	string	string
+1795001817.629034	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	0	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795001817.651501	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	1	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795001817.669411	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	2	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795001817.690203	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	3	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795001817.709361	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	4	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795001817.730507	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	5	ModbusGuard::Unauthorized_Write	write from a host not in the allowlist
+1795001817.730507	CZ4poWFz2oiThNwN4	172.27.224.41	172.27.224.250	0	ModbusGuard::Malformed_Modbus	invalid value for modbus write single coil request 1
+1795002098.025844	CyybyG4F4pAVy9xFTj	172.27.224.41	172.27.224.250	1	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795002294.748818	CbYwcX9ms7OFwL3r	172.27.224.41	172.27.224.250	1	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1795002300.378677	C6RA1Q3E0T5HR30xsc	172.27.224.41	172.27.224.250	1	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+#close	2026-12-28-11-18-03

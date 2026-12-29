@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	notice
+#open	2026-12-28-11-18-07
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	file_mime_type	file_desc	proto	note	msg	sub	src	dst	p	n	peer_descr	actions	email_dest	suppress_for	remote_location.country_code	remote_location.region	remote_location.city	remote_location.latitude	remote_location.longitude
+#types	time	string	addr	port	addr	port	string	string	string	enum	enum	string	string	addr	addr	port	count	string	set[enum]	set[string]	interval	string	string	string	double	double
+1798118561.459695	CuGbJ342uyuVj71w3	172.27.224.49	32972	172.27.224.250	502	-	-	-	tcp	ModbusGuard::Unauthorized_Client	172.27.224.49 -> 172.27.224.250 FC 3: request from a host not in the allowlist	-	172.27.224.49	172.27.224.250	502	-	-	Notice::ACTION_LOG	(empty)	600.000000	-	-	-	-	-
+1798119176.995241	Cn6pBx40pJYxZRupAg	172.27.224.49	39582	172.27.224.250	502	-	-	-	tcp	ModbusGuard::Engineering_Access	172.27.224.49 -> 172.27.224.250 FC 43: diagnostic, identification or engineering function	-	172.27.224.49	172.27.224.250	502	-	-	Notice::ACTION_LOG	(empty)	600.000000	-	-	-	-	-
+1798119508.323606	-	-	-	-	-	-	-	-	-	ModbusGuard::Port_Scan	172.27.224.49 probed 8 TCP ports on 172.27.224.200 within 5.0 mins	-	172.27.224.49	172.27.224.200	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+#close	2026-12-28-11-18-08

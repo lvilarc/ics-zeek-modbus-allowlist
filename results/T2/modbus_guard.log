@@ -1,0 +1,28 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	modbus_guard
+#open	2026-12-28-11-17-59
+#fields	ts	uid	src	dst	fc	kind	detail
+#types	time	string	addr	addr	count	string	string
+1794752866.290541	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	43	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.302593	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.311993	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.322450	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.331894	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.342765	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.351930	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.362623	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.371952	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.382624	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.392201	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.402533	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.411839	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.422611	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.432101	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.442584	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.451910	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.462595	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1794752866.472602	C3kCnx2hvhc589ybb2	172.27.224.44	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+#close	2026-12-28-11-18-00

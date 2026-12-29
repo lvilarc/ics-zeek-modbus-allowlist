@@ -1,0 +1,30 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	modbus_guard
+#open	2026-12-28-11-18-16
+#fields	ts	uid	src	dst	fc	kind	detail
+#types	time	string	addr	addr	count	string	string
+1798115368.225927	CzwcTN1rgAHmcgtfpf	172.27.224.10	172.27.224.250	3	ModbusGuard::Unauthorized_Address	registers 100-110 outside the allowed range
+1798118561.459695	Cqi6Wl3yGGpwEdIqPg	172.27.224.49	172.27.224.250	3	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1798119176.995241	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	43	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.006985	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.016232	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.026858	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.036565	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.046588	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.057169	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.067478	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.076930	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.086304	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.097234	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.106178	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.116880	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.126346	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.136736	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.147491	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.156803	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.166259	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.177871	CKY6fGXCzWa7rMnI4	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+#close	2026-12-28-11-18-19

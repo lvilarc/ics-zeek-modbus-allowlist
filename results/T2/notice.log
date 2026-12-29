@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	notice
+#open	2026-12-28-11-17-59
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	file_mime_type	file_desc	proto	note	msg	sub	src	dst	p	n	peer_descr	actions	email_dest	suppress_for	remote_location.country_code	remote_location.region	remote_location.city	remote_location.latitude	remote_location.longitude
+#types	time	string	addr	port	addr	port	string	string	string	enum	enum	string	string	addr	addr	port	count	string	set[enum]	set[string]	interval	string	string	string	double	double
+1794752686.846985	-	-	-	-	-	-	-	-	-	ModbusGuard::Port_Scan	172.27.224.49 probed 8 TCP ports on 172.27.224.200 within 5.0 mins	-	172.27.224.49	172.27.224.200	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+1794752865.630048	-	-	-	-	-	-	-	-	-	ModbusGuard::New_Host	unknown host 172.27.224.44 (MAC 00:0c:29:79:66:34)	00:0c:29:79:66:34	172.27.224.44	-	-	-	-	Notice::ACTION_LOG	(empty)	86400.000000	-	-	-	-	-
+1794752866.290541	C3kCnx2hvhc589ybb2	172.27.224.44	39368	172.27.224.250	502	-	-	-	tcp	ModbusGuard::Engineering_Access	172.27.224.44 -> 172.27.224.250 FC 43: diagnostic, identification or engineering function	-	172.27.224.44	172.27.224.250	502	-	-	Notice::ACTION_LOG	(empty)	600.000000	-	-	-	-	-
+1794754121.979471	-	-	-	-	-	-	-	-	-	ModbusGuard::New_Host	unknown host 172.27.224.41 (MAC 00:0c:29:a9:70:01)	00:0c:29:a9:70:01	172.27.224.41	-	-	-	-	Notice::ACTION_LOG	(empty)	86400.000000	-	-	-	-	-
+1794754273.979378	-	-	-	-	-	-	-	-	-	ModbusGuard::Port_Scan	172.27.224.49 probed 8 TCP ports on 172.27.224.250 within 5.0 mins	-	172.27.224.49	172.27.224.250	-	-	-	Notice::ACTION_LOG	(empty)	3600.000000	-	-	-	-	-
+#close	2026-12-28-11-18-00

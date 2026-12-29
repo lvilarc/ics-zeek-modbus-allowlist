@@ -1,0 +1,29 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	modbus_guard
+#open	2026-12-24-13-22-41
+#fields	ts	uid	src	dst	fc	kind	detail
+#types	time	string	addr	addr	count	string	string
+1798118561.459693	C81dl7dPhBaMjAQM9	172.27.224.49	172.27.224.250	3	ModbusGuard::Unauthorized_Client	request from a host not in the allowlist
+1798119176.995239	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	43	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.006983	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.016229	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.026856	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.036562	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.046570	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.057166	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.067475	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.076927	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.086301	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.097232	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.106175	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.116878	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.126344	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.136733	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.147488	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.156800	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.166257	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+1798119177.177868	CxoM8l3nHwDCFsoosk	172.27.224.49	172.27.224.250	90	ModbusGuard::Engineering_Access	diagnostic, identification or engineering function
+#close	2026-12-24-13-39-28
